@@ -134,7 +134,7 @@ export default function Hero() {
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
                 Specialized in <span className="text-primary font-semibold">MERN Stack</span> with{" "}
                 <span className="font-semibold text-foreground">6+ months</span> of hands-on experience building
-                scalable web applications, RESTful APIs, microservices, and real-time systems with WebSockets
+                scalable web applications, RESTful APIs, and real-time systems with WebSockets.
               </p>
             </div>
 
@@ -165,7 +165,7 @@ export default function Hero() {
               <h3 className="text-sm font-semibold text-muted-foreground mb-4 uppercase tracking-wider">Connect</h3>
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="https://github.com/marojuajay"
+                  href="https://github.com/ajaymaroju111"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hero-social glass-card p-3 rounded-xl bg-primary/10 hover:bg-primary/20 backdrop-blur-sm border border-primary/30 cursor-pointer hover:scale-110 transition-all duration-300"
@@ -173,7 +173,7 @@ export default function Hero() {
                   <Github className="w-6 h-6 text-primary" />
                 </a>
                 <a
-                  href="https://linkedin.com/in/maroju-ajay"
+                  href="https://www.linkedin.com/in/marojuajay/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hero-social glass-card p-3 rounded-xl bg-primary/10 hover:bg-primary/20 backdrop-blur-sm border border-primary/30 cursor-pointer hover:scale-110 transition-all duration-300"

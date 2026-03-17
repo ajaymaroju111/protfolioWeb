@@ -9,42 +9,34 @@ const projects = [
   {
     title: "Patiofy",
     description:
-      "Full-Stack E-commerce Platform with scalable RESTful APIs, JWT authentication, real-time inventory updates using WebSockets, and microservices architecture",
-    tech: ["Node.js", "Express.js", "AWS", "MongoDB", "JWT", "Docker", "GitLab CI/CD"],
-    link: "https://patiofy.co.in",
+      "Full-Stack E-commerce Platform with scalable RESTful APIs, JWT authentication, real-time inventory updates using WebSockets, and monolithic architecture",
+    tech: ["Node.js", "Express.js", "AWS", "MongoDB", "JWT", "Docker", "CI/CD"],
+    link: "https://github.com/ajaymaroju111/patiofy_ecommerece_Backend",
     period: "March 2025 - June 2025",
   },
   {
-    title: "Employee Management System",
+    title: "OrderUK-Food Delivery App",
     description:
-      "Full Stack application with React.js frontend and Java Spring Boot backend, featuring JWT authentication, role-based access, and efficient employee operations",
-    tech: ["Java", "Spring Boot", "React.js", "MySQL", "Tailwind CSS", "REST APIs", "JWT"],
-    github: "#",
-    period: "Sept 2025 - Oct 2025",
+      "OrderUK is a scalable full-stack e-commerce application built using a microservices architecture, enabling efficient handling of user authentication, product management, and order processing with high performance and reliability.",
+    tech: ["Node.js", "Nest.js", "Nest.js", "mongoDB", "PostgreSQL", "Tailwind CSS", "REST APIs", "RabbitMQ", "Docker", "CI/CD", "JWT Authentication"],
+    github: "https://github.com/ajaymaroju111/delivery_backend",
+    period: "Sept 2025 - ongoing",
   },
   {
-    title: "Z and Z Shopping",
+    title: "Z and Z Multi-Vendor Shopping",
     description:
-      "Multi-Vendor E-commerce Platform with microservices architecture, Redis session management, and automated CI/CD pipelines",
-    tech: ["Node.js", "AWS", "Express.js", "Redis", "MongoDB", "Microservices", "JWT"],
-    link: "#",
+      "Z&Z Shopping is a full-stack e-commerce web application built to deliver a smooth and responsive online shopping experience. It includes features like user authentication, product browsing, cart management, and secure order processing, with a focus on clean architecture and performance.",
+    tech: ["Node.js", "AWS", "Express.js", "MongoDB", "JWT", "Git"],
+    link: "https://github.com/ajaymaroju111/Zplus",
     period: "Present",
   },
   {
-    title: "Jazz Money",
+    title: "Jass Money",
     description:
       "React frontend project with responsive UI built using Tailwind CSS, featuring dynamic updates and interactive features",
     tech: ["React.js", "HTML", "CSS", "JavaScript", "Tailwind CSS"],
-    link: "#",
+    link: "https://github.com/ajaymaroju111/jass_money",
     period: "Sep 2024 - Dec 2024",
-  },
-  {
-    title: "Bank Management System",
-    description:
-      "Desktop banking application with Java Swing GUI, JDBC/MySQL integration, and features like transaction history, PDF export, and email notifications",
-    tech: ["Java", "Swing GUI", "JDBC", "MySQL", "PDF Export"],
-    github: "#",
-    period: "Sep 2023 - Nov 2023",
   },
 ]
 

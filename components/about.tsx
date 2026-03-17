@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react"
 import SectionWrapper from "./section-wrapper"
 import { Code2, Database, Layers, Zap } from "lucide-react"
+import Image from "next/image"
 
 export default function About() {
   const sectionRef = useRef<HTMLDivElement>(null)
@@ -101,14 +102,15 @@ export default function About() {
               <div className="glass-card p-8 rounded-3xl bg-gradient-to-br from-primary/10 via-purple-500/10 to-pink-500/10 backdrop-blur-xl border border-primary/30 shadow-2xl">
                 <div className="relative aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/30 via-purple-500/30 to-pink-500/30 backdrop-blur-sm border-2 border-primary/50">
                   {/* Placeholder with gradient overlay */}
-                  <div className="absolute inset-0 flex items-center justify-center">
+                  {/* <div className="absolute inset-0 flex items-center justify-center">
                     <div className="text-center">
                       <div className="w-32 h-32 mx-auto mb-4 rounded-full bg-primary/20 flex items-center justify-center border-4 border-primary/40">
                         <span className="text-6xl font-bold text-primary">MA</span>
                       </div>
                       <p className="text-lg text-muted-foreground">Maroju Ajay</p>
                     </div>
-                  </div>
+                  </div> */}
+                  <Image src="/DSC_4263.jpg" alt="Profile Image" width={120} height={120} className="w-full h-full object-cover" />
                   {/* Decorative gradient overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
                 </div>
@@ -140,14 +142,10 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-4 text-foreground">Full Stack Developer</h3>
               <p className="text-base md:text-lg leading-relaxed text-muted-foreground mb-4">
                 Results-driven Full Stack Developer with over{" "}
-                <span className="text-primary font-semibold">6 months of experience</span> specializing in the MERN
-                stack (MongoDB, Express.js, React.js, Node.js). Demonstrated expertise in building scalable RESTful
-                APIs, real-time applications with WebSockets, microservice architectures, and secure authentication.
+                <span className="text-primary font-semibold">6 months of experience</span> Entry-level MERN Stack Developer with foundational experience in MongoDB, Express.js, React.js, and Node.js. Familiar with building RESTful APIs, basic real-time features using WebSockets, microservices concepts, and implementing secure authentication mechanisms.
               </p>
               <p className="text-base md:text-lg leading-relaxed text-muted-foreground">
-                Proficient in DevOps tools (Docker, CI/CD, Redis, Kafka), agile methodologies, and clean code practices.
-                Eager to leverage strong problem-solving abilities and collaborative skills to deliver robust,
-                production-grade software solutions in dynamic environments.
+                Familiar with DevOps tools like Docker, CI/CD basics, and Redis, along with agile methodologies and clean code practices. Eager to apply strong problem-solving skills and a collaborative mindset to build reliable, production-ready applications while growing as a developer.
               </p>
             </div>
 
